@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DKU Merch Store</title>
+  <meta name="description" content="Apparel, accessories, stationery and keepsakes from the Duke Kunshan University store catalogue. A CS201 data structures project.">
+  <meta name="theme-color" content="#003A80">
+  <link rel="icon" type="image/png" href="images/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <div class="announce">
+    <div class="container announce-row">
+      <span>Pay with your DKU Card and save <strong>10%</strong> on everything</span>
+      <span class="announce-extra">Order online or collect in store</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-row">
+      <a href="#/" class="brand" aria-label="DKU Merch Store home">
+        <img src="images/brand/dku-emblem.png" alt="" width="40" height="34">
+        <span class="brand-text"><small>Duke Kunshan University</small><strong>DKU Merch Store</strong></span>
+      </a>
+
+      <form class="header-search" id="header-search" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" name="q" id="header-q" placeholder="Search hoodies, notebooks, magnets…" aria-label="Search products" autocomplete="off">
+      </form>
+
+      <div class="header-actions">
+        <a href="#/shop" class="icon-btn search-toggle" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </a>
+        <a href="#/cart" class="cart-btn" id="cart-btn" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="cart-label">Cart</span>
+          <span class="cart-count empty" id="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+
+    <nav class="cat-nav" aria-label="Product categories">
+      <div class="container cat-nav-row">
+        <div class="cat-links">
+          <a href="#/shop" data-cat="all">Shop All</a>
+          <a href="#/shop?category=apparel" data-cat="apparel">Apparel</a>
+          <a href="#/shop?category=accessories" data-cat="accessories">Accessories</a>
+          <a href="#/shop?category=bags" data-cat="bags">Bags</a>
+          <a href="#/shop?category=stationery" data-cat="stationery">Stationery</a>
+          <a href="#/shop?category=keepsakes" data-cat="keepsakes">Keepsakes &amp; Gifts</a>
+          <a href="#/shop?category=home" data-cat="home">Home &amp; Drinkware</a>
+          <a href="#/gift-sets" data-page="gift-sets">Gift Sets</a>
+        </div>
+        <div class="cat-links cat-links-extra">
+          <a href="#/orders" data-page="orders">Order Queue</a>
+          <a href="#/under-the-hood" data-page="under-the-hood">Under the Hood</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#/" class="brand brand-light">
+          <img src="images/brand/dku-emblem.png" alt="" width="40" height="34">
+          <span class="brand-text"><small>Duke Kunshan University</small><strong>DKU Merch Store</strong></span>
+        </a>
+        <p>Apparel, stationery and keepsakes from the Duke Kunshan University store in Kunshan, Jiangsu.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="#/shop?category=apparel">Apparel</a>
+        <a href="#/shop?category=accessories">Accessories</a>
+        <a href="#/shop?category=bags">Bags</a>
+        <a href="#/shop?category=stationery">Stationery</a>
+        <a href="#/shop?category=keepsakes">Keepsakes &amp; Gifts</a>
+        <a href="#/shop?category=home">Home &amp; Drinkware</a>
+      </div>
+      <div class="footer-col">
+        <h4>Store</h4>
+        <a href="#/gift-sets">Gift Sets</a>
+        <a href="#/cart">Your Cart</a>
+        <a href="#/orders">Order Queue</a>
+        <a href="#/under-the-hood">Under the Hood</a>
+      </div>
+      <div class="footer-col">
+        <h4>Good to know</h4>
+        <p>Pay with a DKU Card for 10% off all products.</p>
+        <p>A single price applies to every variant. A price range covers different variants; the store confirms the final price.</p>
+        <p>Store enquiries listed in the catalogue:<br><a href="mailto:dku-merchandise@dukekunshan.edu.cn">dku-merchandise@dukekunshan.edu.cn</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>DKU Merch Store is a CS201 student project built from the DKU Store product catalogue. It is not an official Duke Kunshan University website, and no real orders or payments are taken.</span>
+      <span class="footer-tech">Java · ArrayList · LinkedList · Stack · Queue · HashMap · Sorting &amp; Searching</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal-panel"></div>
+  </div>
+
+  <div class="toast-stack" id="toasts" aria-live="polite"></div>
+
+  <!-- Order matters: helpers first, router last -->
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
