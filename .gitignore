@@ -1,0 +1,14 @@
+target/
+data/
+node_modules/
+src/main/frontend/generated/
+src/main/bundles/
+package.json
+package-lock.json
+vite.config.ts
+vite.generated.ts
+tsconfig.json
+types.d.ts
+.idea/
+*.iml
+.vscode/

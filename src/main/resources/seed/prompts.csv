@@ -1,0 +1,28 @@
+id,text,categories,groups,title_pattern,topic
+lab-any,"Name a DKU research lab, group or center",LAB_CENTER,,,labs
+lab-dnas,Name a research group in DKU's Division of Natural and Applied Sciences,LAB_CENTER,dnas,,labs
+lab-social,Name a lab in DKU's Division of Social Sciences,LAB_CENTER,social,,labs
+lab-center,Name a DKU research center or institute-level office,LAB_CENTER,center,,labs
+fac-any,Name any member of the DKU faculty,PROFESSOR,,,faculty
+fac-assoc,Name a DKU Associate Professor,PROFESSOR,associate,,faculty
+fac-lead,"Name a DKU faculty member whose title includes a leadership role (Dean, Director, Chair...)",PROFESSOR,leadership,,faculty
+fac-lecturer,Name a DKU lecturer,PROFESSOR,lecturer,,faculty
+fac-lang,Name a DKU faculty member who teaches a language,PROFESSOR,,(?i)\b(language|chinese|english|korean|japanese|spanish|french|german)\b,faculty
+fac-env,Name a DKU faculty member in environmental science or policy,PROFESSOR,,(?i)\benviron,faculty
+fac-econ,Name a DKU faculty member in economics,PROFESSOR,,(?i)econom,faculty
+fac-gh,Name a DKU faculty member in global health,PROFESSOR,,(?i)global health,faculty
+fac-math,Name a DKU faculty member in mathematics,PROFESSOR,,(?i)\bmathematic,faculty
+fac-hist,Name a DKU faculty member in history,PROFESSOR,,(?i)\bhistory\b,faculty
+fac-data,Name a DKU faculty member in computer or data science,PROFESSOR,,(?i)\b(computer|computation|computational|data)\b,faculty
+fac-arts,"Name a DKU faculty member in the arts, music or media",PROFESSOR,,(?i)\b(arts?|music|media)\b,faculty
+fac-hum,"Name a DKU faculty member in philosophy, religion, literature or writing",PROFESSOR,,(?i)(philosoph|religio|literature|writing),faculty
+fac-sci,"Name a DKU faculty member in biology, chemistry or neuroscience",PROFESSOR,,(?i)(biolog|chemist|neuroscien),faculty
+sport-club,Name a DKU sport club or varsity team,SPORTS,club|varsity,,sports
+facility,Name a facility in the DKU Sports Complex,FACILITY,,,campus
+campus,Name a building or place on the DKU campus,CAMPUS_LOCATION,,,campus
+kunshan,"Name a place DKU suggests exploring in Kunshan, Suzhou or Shanghai",KUNSHAN_DISCOVERY,,,kunshan
+heritage,Name a water town or heritage site DKU suggests visiting,KUNSHAN_DISCOVERY,water-town|heritage|garden,,kunshan
+club,Name a DKU student club or organization (sport clubs count),CLUB|SPORTS,club|varsity|academic|service|arts|slo,,clubs
+tradition,Name a DKU campus program or tradition,EVENT_TRADITION,campus-program,,events
+holiday,Name a holiday or break on DKU's 2026-27 academic calendar,EVENT_TRADITION,holiday,,events
+program,Name a DKU graduate program,ACADEMIC_PROGRAM,graduate,,programs
