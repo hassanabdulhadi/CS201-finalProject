@@ -24,6 +24,14 @@ public enum Tier {
     public int points() { return points; }
     public String css() { return css; }
 
+    /** The tier worth {@code points} (10, 20, 40, 60, 80 or 100). */
+    public static Tier fromPoints(int points) {
+        for (Tier t : values()) {
+            if (t != MISS && t.points == points) return t;
+        }
+        throw new IllegalArgumentException("No tier is worth " + points + " points");
+    }
+
     /** Emoji square for the shareable result line. */
     public String square() {
         return switch (this) {

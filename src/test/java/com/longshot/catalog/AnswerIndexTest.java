@@ -157,7 +157,7 @@ class AnswerIndexTest {
 
     @Test
     void indexBuildsFromAnyPool() {
-        Entry e = new Entry("x1", Category.LAB_CENTER, "The Example Lab", null, "g", null, null, null, false, null, "QUIZ", null, null, "VERIFIED", "the example lab");
+        Entry e = new Entry("x1", Category.LAB_CENTER, "The Example Lab", null, "g", null, null, "VERIFIED");
         AnswerIndex idx = AnswerIndex.build(List.of(e), Map.of());
         assertThat(idx.lookup("example")).isPresent();
         assertThat(idx.lookup("example lab")).isPresent();

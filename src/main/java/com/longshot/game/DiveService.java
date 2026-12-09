@@ -53,21 +53,19 @@ public class DiveService {
         }
     }
 
-    public record GuessResult(Outcome outcome, String message, PromptState state, RarityScorer.Scored scored, boolean fuzzy) { }
+    public record GuessResult(Outcome outcome, String message, PromptState state, RatedAnswer rated, boolean fuzzy) { }
 
     private final DailySchedule schedule;
     private final Catalog catalog;
-    private final RarityScorer scorer;
     private final DiveEntryRepository dives;
     private final PlayerRepository players;
     private final GameClock clock;
     private final GameProperties props;
 
-    public DiveService(DailySchedule schedule, Catalog catalog, RarityScorer scorer, DiveEntryRepository dives,
+    public DiveService(DailySchedule schedule, Catalog catalog, DiveEntryRepository dives,
                        PlayerRepository players, GameClock clock, GameProperties props) {
         this.schedule = schedule;
         this.catalog = catalog;
-        this.scorer = scorer;
         this.dives = dives;
         this.players = players;
         this.clock = clock;
@@ -116,7 +114,6 @@ public class DiveService {
     @Transactional
     public GuessResult guess(long playerId, RunKey run, int index, String typed) {
         validate(run, false);
-        LocalDate day = run.day();
         DiveEntry e = dives.findSlot(playerId, run, index)
                 .orElseThrow(() -> new GameException("This prompt has not started."));
         Prompt prompt = catalog.prompt(e.getPromptId()).orElseThrow();
@@ -140,7 +137,7 @@ public class DiveService {
                     stateOf(index, prompt, e), null, false);
         }
         // An answer can fit several entries ("Volleyball" = men's or women's club). Skip any already used today,
-        // then count it as the most common remaining one, so a vague answer never scores more than a precise one.
+        // then count it as the remaining one with the fewest points, so a vague answer never scores more than a precise one.
         Set<String> used = usedElsewhere(playerId, run, index);
         List<String> open = match.get().candidates().stream().filter(id -> !used.contains(id)).toList();
         if (open.isEmpty()) {
@@ -148,13 +145,13 @@ public class DiveService {
             return new GuessResult(Outcome.ALREADY_USED, "You already used " + u.name() + " in this run. Pick a different answer.",
                     stateOf(index, prompt, e), null, false);
         }
-        LinkedHashMap<String, RarityScorer.Scored> pool = scorer.scorePool(prompt, catalog.prior(day), crowdCounts(prompt.id(), playerId));
-        String answerId = open.stream().max(Comparator.comparingDouble(id -> pool.get(id).ratio())).orElseThrow();
-        RarityScorer.Scored scored = pool.get(answerId);
-        e.accept(answerId, scored.entry().name(), text, scored.tier(), scored.explanation(prompt.size()), clock.now());
-        String msg = scored.entry().name() + " - " + scored.tier().label() + ", +" + scored.points() + " points"
+        // fixed points from answer_points.csv; for a vague answer take the lowest-scoring open candidate
+        String answerId = open.stream().min(Comparator.comparingInt(prompt::points)).orElseThrow();
+        RatedAnswer rated = new RatedAnswer(catalog.entry(answerId).orElseThrow(), Tier.fromPoints(prompt.points(answerId)));
+        e.accept(answerId, rated.entry().name(), text, rated.tier(), rated.explanation(), clock.now());
+        String msg = rated.entry().name() + " - " + rated.tier().label() + ", +" + rated.points() + " points"
                 + (match.get().fuzzy() ? " (typo forgiven)" : "");
-        return new GuessResult(Outcome.ACCEPTED, msg, stateOf(index, prompt, e), scored, match.get().fuzzy());
+        return new GuessResult(Outcome.ACCEPTED, msg, stateOf(index, prompt, e), rated, match.get().fuzzy());
     }
 
     /** Called by the UI when its countdown reaches zero; the server decides whether time is really up. */
@@ -193,10 +190,9 @@ public class DiveService {
 
     // ------------------------------------------------------------------ results
 
-    /** Current scoring of a prompt's full answer list (for the reveal after the run). */
-    @Transactional(readOnly = true)
-    public LinkedHashMap<String, RarityScorer.Scored> reveal(Prompt prompt, LocalDate day) {
-        return scorer.scorePool(prompt, catalog.prior(day), crowdCounts(prompt.id(), -1L));
+    /** A prompt's full answer list with each answer's fixed tier (for the reveal and the results page). */
+    public List<RatedAnswer> reveal(Prompt prompt) {
+        return RatedAnswer.of(prompt);
     }
 
     public String shareText(DiveState s) {
@@ -269,13 +265,5 @@ public class DiveService {
             if (d.getPromptIndex() != index && d.getAnswerId() != null) used.add(d.getAnswerId());
         }
         return used;
-    }
-
-    private Map<String, Long> crowdCounts(String promptId, long excludePlayer) {
-        HashMap<String, Long> m = new HashMap<>();
-        for (Object[] row : dives.answerCounts(promptId, excludePlayer)) {
-            m.put((String) row[0], ((Number) row[1]).longValue());
-        }
-        return m;
     }
 }

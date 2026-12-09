@@ -1,0 +1,779 @@
+prompt_id,answer_id,points,answer
+lab-any,lab-precision-health-and-medicine-observation-labora,40,Precision Health and Medicine Observation Laboratory
+lab-any,lab-kappes-lab,40,Kappes Lab
+lab-any,lab-remy-neuro-lab,40,Remy Neuro Lab
+lab-any,lab-dku-neuroscience-consortium,80,DKU Neuroscience Consortium
+lab-any,lab-sustainability-assessment-group,40,Sustainability Assessment Group
+lab-any,lab-polymer-innovation-lab,40,Polymer Innovation Lab
+lab-any,lab-long-term-career-science-lab,40,Long-term Career Science Lab
+lab-any,lab-collective-dynamics-lab,40,Collective Dynamics Lab
+lab-any,lab-the-lin-lab,40,The Lin Lab
+lab-any,lab-the-kim-lab,40,The Kim Lab
+lab-any,lab-speech-and-multimodal-intelligent-information-pr,40,Speech and Multimodal Intelligent Information Processing (SMIIP) Lab
+lab-any,lab-rna-biology-group,40,RNA Biology Group
+lab-any,lab-the-kwok-lab,40,The Kwok Lab
+lab-any,lab-the-gu-lab,40,The Gu Lab
+lab-any,lab-the-gynecology-disorders-and-oncology-lab,40,The Gynecology Disorders and Oncology Lab
+lab-any,lab-the-lee-lab,40,The Lee Lab
+lab-any,lab-the-zheng-lab,40,The Zheng Lab
+lab-any,lab-climate-resilient-crop-design-lab,60,Climate Resilient Crop Design Lab
+lab-any,lab-dku-edge-intelligence-lab,40,DKU Edge Intelligence Lab
+lab-any,lab-shi-group-bioinspired-materials-and-fluids,40,Shi Group: Bioinspired Materials and Fluids
+lab-any,lab-global-elections-lab,60,Global Elections Lab
+lab-any,lab-sociotech-futures-lab,60,SocioTech Futures Lab
+lab-any,lab-geopolitics-of-the-twenty-first-century,60,Geopolitics of the Twenty-First Century
+lab-any,lab-behavioral-decisions-for-sustainability-bds-lab,60,Behavioral Decisions for Sustainability (BDS) Lab
+lab-any,lab-the-nest-lab-nurturing-ecosystems-through-social,60,The NEST Lab: Nurturing Ecosystems through Social Ties
+lab-any,lab-economic-history-and-development-research-lab,60,Economic History and Development Research Lab
+lab-any,lab-the-urban-lab,60,The Urban Lab
+lab-any,lab-the-ambition-lab,60,The Ambition Lab
+lab-any,lab-robots-jobs-and-industrial-structure-lab,60,"Robots, Jobs, and Industrial Structure Lab"
+lab-any,lab-home-policy-lab,60,HOME Policy Lab
+lab-any,lab-zu-chongzhi-center-biosciences-lab,60,Zu Chongzhi Center Biosciences Lab
+lab-any,lab-zu-chongzhi-center-data-science-lab,60,Zu Chongzhi Center Data Science Lab
+lab-any,lab-zu-chongzhi-center-math-sciences-lab,60,Zu Chongzhi Center Math Sciences Lab
+lab-any,lab-zu-chongzhi-center-physical-science-lab,60,Zu Chongzhi Center Physical Science Lab
+lab-any,lab-zu-chongzhi-center-social-sciences-arts-lab,60,Zu Chongzhi Center Social Sciences & Arts Lab
+lab-any,center-global-health-research-center,100,Global Health Research Center
+lab-any,center-environmental-research-center,60,Environmental Research Center
+lab-any,center-digital-innovation-research-center,20,Digital Innovation Research Center
+lab-any,center-humanities-research-center,20,Humanities Research Center
+lab-any,center-center-for-the-study-of-contemporary-china,20,Center for the Study of Contemporary China
+lab-any,center-zu-chongzhi-center,10,Zu Chongzhi Center
+lab-any,center-office-for-research-and-lab-infrastructure,60,Office for Research and Lab Infrastructure
+lab-dnas,lab-precision-health-and-medicine-observation-labora,40,Precision Health and Medicine Observation Laboratory
+lab-dnas,lab-kappes-lab,40,Kappes Lab
+lab-dnas,lab-remy-neuro-lab,40,Remy Neuro Lab
+lab-dnas,lab-dku-neuroscience-consortium,80,DKU Neuroscience Consortium
+lab-dnas,lab-sustainability-assessment-group,40,Sustainability Assessment Group
+lab-dnas,lab-polymer-innovation-lab,40,Polymer Innovation Lab
+lab-dnas,lab-long-term-career-science-lab,40,Long-term Career Science Lab
+lab-dnas,lab-collective-dynamics-lab,40,Collective Dynamics Lab
+lab-dnas,lab-the-lin-lab,40,The Lin Lab
+lab-dnas,lab-the-kim-lab,40,The Kim Lab
+lab-dnas,lab-speech-and-multimodal-intelligent-information-pr,40,Speech and Multimodal Intelligent Information Processing (SMIIP) Lab
+lab-dnas,lab-rna-biology-group,40,RNA Biology Group
+lab-dnas,lab-the-kwok-lab,40,The Kwok Lab
+lab-dnas,lab-the-gu-lab,40,The Gu Lab
+lab-dnas,lab-the-gynecology-disorders-and-oncology-lab,40,The Gynecology Disorders and Oncology Lab
+lab-dnas,lab-the-lee-lab,40,The Lee Lab
+lab-dnas,lab-the-zheng-lab,40,The Zheng Lab
+lab-dnas,lab-climate-resilient-crop-design-lab,60,Climate Resilient Crop Design Lab
+lab-dnas,lab-dku-edge-intelligence-lab,40,DKU Edge Intelligence Lab
+lab-dnas,lab-shi-group-bioinspired-materials-and-fluids,40,Shi Group: Bioinspired Materials and Fluids
+lab-social,lab-global-elections-lab,40,Global Elections Lab
+lab-social,lab-sociotech-futures-lab,40,SocioTech Futures Lab
+lab-social,lab-geopolitics-of-the-twenty-first-century,40,Geopolitics of the Twenty-First Century
+lab-social,lab-behavioral-decisions-for-sustainability-bds-lab,40,Behavioral Decisions for Sustainability (BDS) Lab
+lab-social,lab-the-nest-lab-nurturing-ecosystems-through-social,40,The NEST Lab: Nurturing Ecosystems through Social Ties
+lab-social,lab-economic-history-and-development-research-lab,40,Economic History and Development Research Lab
+lab-social,lab-the-urban-lab,40,The Urban Lab
+lab-social,lab-the-ambition-lab,40,The Ambition Lab
+lab-social,lab-robots-jobs-and-industrial-structure-lab,40,"Robots, Jobs, and Industrial Structure Lab"
+lab-social,lab-home-policy-lab,40,HOME Policy Lab
+lab-center,center-global-health-research-center,100,Global Health Research Center
+lab-center,center-environmental-research-center,80,Environmental Research Center
+lab-center,center-digital-innovation-research-center,40,Digital Innovation Research Center
+lab-center,center-humanities-research-center,40,Humanities Research Center
+lab-center,center-center-for-the-study-of-contemporary-china,40,Center for the Study of Contemporary China
+lab-center,center-zu-chongzhi-center,10,Zu Chongzhi Center
+lab-center,center-office-for-research-and-lab-infrastructure,80,Office for Research and Lab Infrastructure
+fac-any,prof-maximiliano-amici,40,Maximiliano Amici
+fac-any,prof-isaac-amoah,40,Isaac Amoah
+fac-any,prof-stephanie-anderson,40,Stephanie Anderson
+fac-any,prof-kristinn-mar-arsaelsson,40,Kristinn Már Ársælsson
+fac-any,prof-benjamin-bacon,60,Benjamin Bacon
+fac-any,prof-floyd-beckford,80,Floyd Beckford
+fac-any,prof-bryce-beemer,40,Bryce Beemer
+fac-any,prof-emerson-bodde,40,Emerson Bodde
+fac-any,prof-quinlan-bowman,40,Quinlan Bowman
+fac-any,prof-junius-brown,80,Junius Brown
+fac-any,prof-xingshi-cai,40,Xingshi Cai
+fac-any,prof-huansheng-cao,40,Huansheng Cao
+fac-any,prof-yecheng-kent-cao,40,Yecheng (Kent) Cao
+fac-any,prof-brandon-castrejon,60,Brandon Castrejon
+fac-any,prof-titas-chakraborty,60,Titas Chakraborty
+fac-any,prof-charles-chang,10,Charles Chang
+fac-any,prof-ruochen-chen,100,Ruochen Chen
+fac-any,prof-chia-chien-eric-chen,40,Chia-Chien (Eric) Chen
+fac-any,prof-meifang-chen,40,Meifang Chen
+fac-any,prof-mengtian-chen,40,Mengtian Chen
+fac-any,prof-yajou-chen,40,YaJou Chen
+fac-any,prof-andrew-cheon,20,Andrew Cheon
+fac-any,prof-seongkyung-cho,10,Seongkyung Cho
+fac-any,prof-chi-yeung-jimmy-choi,40,Chi-Yeung (Jimmy) Choi
+fac-any,prof-jaehee-choi,60,Jaehee Choi
+fac-any,prof-jung-choi,60,Jung Choi
+fac-any,prof-kwang-leong-choy,60,Kwang Leong Choy
+fac-any,prof-nellie-chu,60,Nellie Chu
+fac-any,prof-hwayoung-chun,60,HwaYoung Chun
+fac-any,prof-kaley-clements,40,Kaley Clements
+fac-any,prof-ziv-zeev-cohen,40,Ziv Ze’ev Cohen
+fac-any,prof-jingbo-cui,40,Jingbo Cui
+fac-any,prof-joseph-davies,60,Joseph Davies
+fac-any,prof-laura-davies,60,Laura Davies
+fac-any,prof-richard-davis,60,Richard Davis
+fac-any,prof-liuchun-deng,20,Liuchun Deng
+fac-any,prof-yalin-du,100,Yalin Du
+fac-any,prof-xiaoyu-duan,80,Xiaoyu Duan
+fac-any,prof-eric-eberly,60,Eric Eberly
+fac-any,prof-konstantinos-efstathiou,60,Konstantinos Efstathiou
+fac-any,prof-pablo-encinas-arquero,60,Pablo Encinas Arquero
+fac-any,prof-paolo-epifani,80,Paolo Epifani
+fac-any,prof-jackson-ewing,60,Jackson Ewing
+fac-any,prof-liying-feng,60,Liying Feng
+fac-any,prof-giada-ferrucci,100,Giada Ferrucci
+fac-any,prof-andrew-field,60,Andrew Field
+fac-any,prof-zach-fredman,60,Zach Fredman
+fac-any,prof-kyle-fruh,60,Kyle Fruh
+fac-any,prof-paula-ganga,10,Paula Ganga
+fac-any,prof-xiangdong-gao,100,Xiangdong Gao
+fac-any,prof-joseph-giacomelli,40,Joseph Giacomelli
+fac-any,prof-coraline-goron,40,Coraline Goron
+fac-any,prof-pascal-grange,60,Pascal Grange
+fac-any,prof-chuanhui-gu,20,Chuanhui Gu
+fac-any,prof-ming-gu,40,Ming Gu
+fac-any,prof-pengzhan-guo,10,Pengzhan Guo
+fac-any,prof-benjamin-gutscher,40,Benjamin Gutscher
+fac-any,prof-kolleen-guy,60,Kolleen Guy
+fac-any,prof-hyun-jeong-ha,40,Hyun Jeong Ha
+fac-any,prof-patrick-halpin,40,Patrick Halpin
+fac-any,prof-oren-hanner,80,Oren Hanner
+fac-any,prof-nathan-hauthaler,40,Nathan Hauthaler
+fac-any,prof-jianzi-he,80,Jianzi He
+fac-any,prof-wumeng-he,40,Wumeng He
+fac-any,prof-seth-henderson,40,Seth Henderson
+fac-any,prof-kristin-hiller,60,Kristin Hiller
+fac-any,prof-rebecca-hock,40,Rebecca Hock
+fac-any,prof-gergely-horvath,60,Gergely Horvath
+fac-any,prof-rui-hu,40,Rui Hu
+fac-any,prof-jan-hua-henning,40,Jan Hua-Henning
+fac-any,prof-huaxiong-huanghuanghuaxiong,60,Huaxiong Huang（黄华雄）
+fac-any,prof-kai-huang,40,Kai Huang
+fac-any,prof-kaizhu-huang,60,Kaizhu Huang
+fac-any,prof-linfeng-huang,60,Linfeng Huang
+fac-any,prof-ming-chun-huang,20,Ming-Chun Huang
+fac-any,prof-kim-hunter-gordon,40,Kim Hunter-Gordon
+fac-any,prof-zhenghui-huo,40,Zhenghui Huo
+fac-any,prof-myung-joong-hwang,60,Myung-Joong Hwang
+fac-any,prof-sungjin-im,100,Sungjin Im
+fac-any,prof-yeshim-iqbal,10,Yeshim Iqbal
+fac-any,prof-wenting-ji,40,Wenting Ji
+fac-any,prof-weixi-jiang,60,Weixi Jiang
+fac-any,prof-xin-jin,80,Xin Jin
+fac-any,prof-yucheng-jin,40,Yucheng Jin
+fac-any,prof-lin-jiu,40,Lin Jiu
+fac-any,prof-ferdinand-kappes,40,Ferdinand Kappes
+fac-any,prof-yuechi-kelly,60,Yuechi Kelly
+fac-any,prof-eunyu-kim,10,Eunyu Kim
+fac-any,prof-lauren-knowles,60,Lauren Knowles
+fac-any,prof-domna-kotsifaki,40,Domna Kotsifaki
+fac-any,prof-david-krygier,60,David Krygier
+fac-any,prof-sze-chai-kwok,20,Sze Chai Kwok
+fac-any,prof-selina-lai-henderson,60,Selina Lai-Henderson
+fac-any,prof-ka-leung-lam,10,Ka Leung Lam
+fac-any,prof-david-landry,60,David Landry
+fac-any,prof-heejin-lee,40,Heejin Lee
+fac-any,prof-jessica-lee,60,Jessica Lee
+fac-any,prof-joohyun-lee,10,Joohyun Lee
+fac-any,prof-yitzhak-lewis,40,Yitzhak Lewis
+fac-any,prof-binbin-li,60,Binbin Li
+fac-any,prof-cong-li,40,Cong Li
+fac-any,prof-jinhua-li,60,Jinhua Li
+fac-any,prof-junyi-li,60,Junyi Li
+fac-any,prof-peiyuan-li,10,Peiyuan Li
+fac-any,prof-puyang-li,60,Puyang Li
+fac-any,prof-ruiyi-li,100,Ruiyi Li
+fac-any,prof-wenjing-wendy-li,40,Wenjing (Wendy) Li
+fac-any,prof-xin-li,10,Xin Li
+fac-any,prof-yanran-li,40,Yanran Li
+fac-any,prof-zuchuan-li,40,Zuchuan Li
+fac-any,prof-fan-liang,10,Fan Liang
+fac-any,prof-lei-lin,40,Lei Lin
+fac-any,prof-xianzhi-lin,10,Xianzhi Lin
+fac-any,prof-chang-liu-0,60,Chang Liu
+fac-any,prof-lu-liu,60,Lu Liu
+fac-any,prof-manju-liu,40,Manju Liu
+fac-any,prof-rui-liu,40,Rui Liu
+fac-any,prof-yunguo-liu,100,Yunguo Liu
+fac-any,prof-jiang-long,60,Jiang Long
+fac-any,prof-qian-long,60,Qian Long
+fac-any,prof-ye-lu,60,Ye Lu
+fac-any,prof-bing-luo,10,Bing Luo
+fac-any,prof-ding-ma,40,Ding Ma
+fac-any,prof-andrew-macdonald,60,Andrew Macdonald
+fac-any,prof-scott-maceachern,60,Scott MacEachern
+fac-any,prof-lindsay-mahon-rathnam,40,Lindsay Mahon Rathnam
+fac-any,prof-georg-may,60,Georg May
+fac-any,prof-xiaoxiao-miao,40,Xiaoxiao Miao
+fac-any,prof-yu-miao,60,Yu Miao
+fac-any,prof-james-miller,60,James Miller
+fac-any,prof-mustafa-misir,60,Mustafa Misir
+fac-any,prof-rasoul-namazi,60,Rasoul Namazi
+fac-any,prof-markus-neumann,40,Markus Neumann
+fac-any,prof-claudia-nisa,40,Claudia Nisa
+fac-any,prof-jiran-niu,60,Jiran Niu
+fac-any,prof-jesse-olsavsky,40,Jesse Olsavsky
+fac-any,prof-truls-ostbye,40,Truls Ostbye
+fac-any,prof-xiaofei-pan,60,Xiaofei Pan
+fac-any,prof-lianyun-pang,60,Lianyun Pang
+fac-any,prof-william-parsons,60,William Parsons
+fac-any,prof-adrien-mbar-pouille,40,Adrien Mbar Pouille
+fac-any,prof-pedro-rada,20,Pedro Rada
+fac-any,prof-lincoln-rathnam,60,Lincoln Rathnam
+fac-any,prof-liqi-ren,60,Liqi Ren
+fac-any,prof-renee-richer,60,Renee Richer
+fac-any,prof-robin-rodd,60,Robin Rodd
+fac-any,prof-megan-rogers,40,Megan Rogers
+fac-any,prof-camila-saez-muller,40,Camila Saez Muller
+fac-any,prof-giovanni-santini,40,Giovanni Santini
+fac-any,prof-lie-philip-santoso,40,Lie Philip Santoso
+fac-any,prof-peter-sattler,60,Peter Sattler
+fac-any,prof-pietro-sgobba,80,Pietro Sgobba
+fac-any,prof-layla-shelmerdine,60,Layla Shelmerdine
+fac-any,prof-lee-shelmerdine,60,Lee Shelmerdine
+fac-any,prof-jiacheng-shen,40,Jiacheng Shen
+fac-any,prof-weiwei-shi,10,Weiwei Shi
+fac-any,prof-donald-snow,80,Donald Snow
+fac-any,prof-irina-soboleva,40,Irina Soboleva
+fac-any,prof-kevin-sprague,60,Kevin Sprague
+fac-any,prof-paul-stanley,60,Paul Stanley
+fac-any,prof-peng-sun,40,Peng Sun
+fac-any,prof-yachao-sun,40,Yachao Sun
+fac-any,prof-shu-kit-eric-tam,40,Shu Kit Eric Tam
+fac-any,prof-shenglan-tang,40,Shenglan Tang
+fac-any,prof-hongyang-tao,100,Hongyang Tao
+fac-any,prof-christopher-tebbe,60,Christopher Tebbe
+fac-any,prof-tommaso-tesei,60,Tommaso Tesei
+fac-any,prof-feng-tian,60,Feng Tian
+fac-any,prof-jason-douglas-todd,40,Jason Douglas Todd
+fac-any,prof-anastasia-tsigkou,60,Anastasia Tsigkou
+fac-any,prof-sajida-tuxun,60,Sajida Tuxun
+fac-any,prof-annemieke-van-den-dool,60,Annemieke Van Den Dool
+fac-any,prof-ben-van-overmeire,60,Ben Van Overmeire
+fac-any,prof-john-vandenberg,80,John Vandenberg
+fac-any,prof-juan-carlos-vasquez,40,Juan Carlos Vasquez
+fac-any,prof-avner-vengosh,80,Avner Vengosh
+fac-any,prof-cristiano-villa,60,Cristiano Villa
+fac-any,prof-jason-walsman,40,Jason Walsman
+fac-any,prof-haoran-wan,40,Haoran Wan
+fac-any,prof-hwa-yeong-wang,40,Hwa Yeong Wang
+fac-any,prof-meng-wang,60,Meng Wang
+fac-any,prof-mengqi-wang,40,Mengqi Wang
+fac-any,prof-shan-wang,60,Shan Wang
+fac-any,prof-xiao-wang,40,Xiao Wang
+fac-any,prof-xiawa-wang,40,Xiawa Wang
+fac-any,prof-yu-wang,60,Yu Wang
+fac-any,prof-erika-weinthal,40,Erika Weinthal
+fac-any,prof-daniel-weissglass,40,Daniel Weissglass
+fac-any,prof-paul-weng,60,Paul Weng
+fac-any,prof-zhenjie-weng,40,Zhenjie Weng
+fac-any,prof-peter-john-wergin,60,Peter John Wergin
+fac-any,prof-marcus-werner,60,Marcus Werner
+fac-any,prof-jonathan-wiener,20,Jonathan Wiener
+fac-any,prof-erin-wilkerson,60,Erin Wilkerson
+fac-any,prof-travis-wilkerson,60,Travis Wilkerson
+fac-any,prof-andrew-thomas-wortham,80,Andrew Thomas Wortham
+fac-any,prof-chenkai-wu,60,Chenkai Wu
+fac-any,prof-keping-wu,60,Keping Wu
+fac-any,prof-qian-wu,40,Qian Wu
+fac-any,prof-zairong-xiang,60,Zairong Xiang
+fac-any,prof-fujie-xu,60,Fujie Xu
+fac-any,prof-hanzhang-xu,80,Hanzhang Xu
+fac-any,prof-li-xu,60,Li Xu
+fac-any,prof-shixin-xu,60,Shixin Xu
+fac-any,prof-vivian-xu,40,Vivian Xu
+fac-any,prof-xiaoqian-xu,60,Xiaoqian Xu
+fac-any,prof-jia-yan,60,Jia Yan
+fac-any,prof-lijing-yan,80,Lijing Yan
+fac-any,prof-yanran-yang,10,Yanran Yang
+fac-any,prof-zhenyu-yang,80,Zhenyu Yang
+fac-any,prof-hui-yao,60,Hui Yao
+fac-any,prof-fang-fang-yin,10,Fang-Fang Yin
+fac-any,prof-jiahua-yue,40,Jiahua Yue
+fac-any,prof-jianbo-yue,80,Jianbo Yue
+fac-any,prof-caio-yurgel,60,Caio Yurgel
+fac-any,prof-chen-zhang,10,Chen Zhang
+fac-any,prof-feifan-zhang,40,Feifan Zhang
+fac-any,prof-junjie-zhang,40,Junjie Zhang
+fac-any,prof-lei-zhang,40,Lei Zhang
+fac-any,prof-luyao-zhang,10,Luyao Zhang
+fac-any,prof-tan-zhang,10,Tan Zhang
+fac-any,prof-tao-zhang,40,Tao Zhang
+fac-any,prof-tong-zhang,40,Tong Zhang
+fac-any,prof-xiaochen-zhang,40,Xiaochen Zhang
+fac-any,prof-xin-zhang,60,Xin Zhang
+fac-any,prof-xinyu-zhang,80,Xinyu Zhang
+fac-any,prof-yujia-zhang,40,Yujia Zhang
+fac-any,prof-jinkou-zhao,100,Jinkou Zhao
+fac-any,prof-kuangyu-zhao,80,Kuangyu Zhao
+fac-any,prof-zhibin-zhao,80,Zhibin Zhao
+fac-any,prof-changcheng-zheng,10,Changcheng Zheng
+fac-any,prof-tongshu-zheng,40,Tongshu Zheng
+fac-any,prof-yiren-zheng,100,Yiren Zheng
+fac-any,prof-wen-zhou,40,Wen Zhou
+fac-any,prof-xiayun-sophia-zhou,60,Xiayun (Sophia) Zhou
+fac-any,prof-yili-zhou,80,Yili Zhou
+fac-any,prof-yisu-zhou,40,Yisu Zhou
+fac-any,prof-fangsheng-zhu,40,Fangsheng Zhu
+fac-any,prof-qian-zhu,60,Qian Zhu
+fac-any,prof-dongmian-zou,40,Dongmian Zou
+fac-assoc,prof-benjamin-bacon,60,Benjamin Bacon
+fac-assoc,prof-titas-chakraborty,60,Titas Chakraborty
+fac-assoc,prof-andrew-cheon,20,Andrew Cheon
+fac-assoc,prof-nellie-chu,60,Nellie Chu
+fac-assoc,prof-liuchun-deng,20,Liuchun Deng
+fac-assoc,prof-jackson-ewing,60,Jackson Ewing
+fac-assoc,prof-andrew-field,60,Andrew Field
+fac-assoc,prof-kyle-fruh,60,Kyle Fruh
+fac-assoc,prof-pascal-grange,60,Pascal Grange
+fac-assoc,prof-chuanhui-gu,20,Chuanhui Gu
+fac-assoc,prof-linfeng-huang,60,Linfeng Huang
+fac-assoc,prof-ming-chun-huang,20,Ming-Chun Huang
+fac-assoc,prof-myung-joong-hwang,60,Myung-Joong Hwang
+fac-assoc,prof-sze-chai-kwok,20,Sze Chai Kwok
+fac-assoc,prof-binbin-li,60,Binbin Li
+fac-assoc,prof-andrew-macdonald,60,Andrew Macdonald
+fac-assoc,prof-georg-may,60,Georg May
+fac-assoc,prof-mustafa-misir,60,Mustafa Misir
+fac-assoc,prof-rasoul-namazi,60,Rasoul Namazi
+fac-assoc,prof-lincoln-rathnam,60,Lincoln Rathnam
+fac-assoc,prof-renee-richer,60,Renee Richer
+fac-assoc,prof-robin-rodd,60,Robin Rodd
+fac-assoc,prof-tommaso-tesei,60,Tommaso Tesei
+fac-assoc,prof-anastasia-tsigkou,60,Anastasia Tsigkou
+fac-assoc,prof-cristiano-villa,60,Cristiano Villa
+fac-assoc,prof-yu-wang,60,Yu Wang
+fac-assoc,prof-paul-weng,60,Paul Weng
+fac-assoc,prof-travis-wilkerson,60,Travis Wilkerson
+fac-assoc,prof-chenkai-wu,60,Chenkai Wu
+fac-assoc,prof-keping-wu,60,Keping Wu
+fac-assoc,prof-shixin-xu,60,Shixin Xu
+fac-assoc,prof-xiaoqian-xu,60,Xiaoqian Xu
+fac-assoc,prof-caio-yurgel,60,Caio Yurgel
+fac-lead,prof-jung-choi,60,Jung Choi
+fac-lead,prof-kwang-leong-choy,60,Kwang Leong Choy
+fac-lead,prof-jingbo-cui,40,Jingbo Cui
+fac-lead,prof-laura-davies,60,Laura Davies
+fac-lead,prof-richard-davis,60,Richard Davis
+fac-lead,prof-konstantinos-efstathiou,60,Konstantinos Efstathiou
+fac-lead,prof-zach-fredman,60,Zach Fredman
+fac-lead,prof-kolleen-guy,60,Kolleen Guy
+fac-lead,prof-kristin-hiller,60,Kristin Hiller
+fac-lead,prof-gergely-horvath,60,Gergely Horvath
+fac-lead,prof-huaxiong-huanghuanghuaxiong,60,Huaxiong Huang（黄华雄）
+fac-lead,prof-kai-huang,20,Kai Huang
+fac-lead,prof-kaizhu-huang,60,Kaizhu Huang
+fac-lead,prof-ferdinand-kappes,20,Ferdinand Kappes
+fac-lead,prof-selina-lai-henderson,60,Selina Lai-Henderson
+fac-lead,prof-jinhua-li,60,Jinhua Li
+fac-lead,prof-junyi-li,60,Junyi Li
+fac-lead,prof-xin-li,10,Xin Li
+fac-lead,prof-qian-long,60,Qian Long
+fac-lead,prof-scott-maceachern,60,Scott MacEachern
+fac-lead,prof-james-miller,60,James Miller
+fac-lead,prof-truls-ostbye,40,Truls Ostbye
+fac-lead,prof-william-parsons,60,William Parsons
+fac-lead,prof-liqi-ren,60,Liqi Ren
+fac-lead,prof-paul-stanley,60,Paul Stanley
+fac-lead,prof-shenglan-tang,40,Shenglan Tang
+fac-lead,prof-feng-tian,60,Feng Tian
+fac-lead,prof-jason-douglas-todd,20,Jason Douglas Todd
+fac-lead,prof-annemieke-van-den-dool,60,Annemieke Van Den Dool
+fac-lead,prof-ben-van-overmeire,60,Ben Van Overmeire
+fac-lead,prof-john-vandenberg,80,John Vandenberg
+fac-lead,prof-mengqi-wang,20,Mengqi Wang
+fac-lead,prof-shan-wang,60,Shan Wang
+fac-lead,prof-marcus-werner,60,Marcus Werner
+fac-lead,prof-zairong-xiang,60,Zairong Xiang
+fac-lead,prof-fujie-xu,60,Fujie Xu
+fac-lead,prof-fang-fang-yin,10,Fang-Fang Yin
+fac-lead,prof-junjie-zhang,40,Junjie Zhang
+fac-lead,prof-xin-zhang,60,Xin Zhang
+fac-lead,prof-changcheng-zheng,10,Changcheng Zheng
+fac-lead,prof-yisu-zhou,40,Yisu Zhou
+fac-lead,prof-qian-zhu,60,Qian Zhu
+fac-lecturer,prof-brandon-castrejon,40,Brandon Castrejon
+fac-lecturer,prof-ruochen-chen,80,Ruochen Chen
+fac-lecturer,prof-jaehee-choi,40,Jaehee Choi
+fac-lecturer,prof-hwayoung-chun,40,HwaYoung Chun
+fac-lecturer,prof-joseph-davies,40,Joseph Davies
+fac-lecturer,prof-yalin-du,80,Yalin Du
+fac-lecturer,prof-eric-eberly,40,Eric Eberly
+fac-lecturer,prof-pablo-encinas-arquero,40,Pablo Encinas Arquero
+fac-lecturer,prof-liying-feng,40,Liying Feng
+fac-lecturer,prof-giada-ferrucci,80,Giada Ferrucci
+fac-lecturer,prof-benjamin-gutscher,20,Benjamin Gutscher
+fac-lecturer,prof-sungjin-im,80,Sungjin Im
+fac-lecturer,prof-yuechi-kelly,40,Yuechi Kelly
+fac-lecturer,prof-lauren-knowles,40,Lauren Knowles
+fac-lecturer,prof-david-krygier,40,David Krygier
+fac-lecturer,prof-jessica-lee,40,Jessica Lee
+fac-lecturer,prof-cong-li,20,Cong Li
+fac-lecturer,prof-puyang-li,40,Puyang Li
+fac-lecturer,prof-ruiyi-li,80,Ruiyi Li
+fac-lecturer,prof-chang-liu-0,40,Chang Liu
+fac-lecturer,prof-lu-liu,40,Lu Liu
+fac-lecturer,prof-jiang-long,40,Jiang Long
+fac-lecturer,prof-ye-lu,40,Ye Lu
+fac-lecturer,prof-yu-miao,40,Yu Miao
+fac-lecturer,prof-jiran-niu,40,Jiran Niu
+fac-lecturer,prof-xiaofei-pan,40,Xiaofei Pan
+fac-lecturer,prof-lianyun-pang,40,Lianyun Pang
+fac-lecturer,prof-pedro-rada,10,Pedro Rada
+fac-lecturer,prof-peter-sattler,40,Peter Sattler
+fac-lecturer,prof-layla-shelmerdine,40,Layla Shelmerdine
+fac-lecturer,prof-lee-shelmerdine,40,Lee Shelmerdine
+fac-lecturer,prof-kevin-sprague,40,Kevin Sprague
+fac-lecturer,prof-hongyang-tao,80,Hongyang Tao
+fac-lecturer,prof-christopher-tebbe,40,Christopher Tebbe
+fac-lecturer,prof-sajida-tuxun,40,Sajida Tuxun
+fac-lecturer,prof-meng-wang,40,Meng Wang
+fac-lecturer,prof-peter-john-wergin,40,Peter John Wergin
+fac-lecturer,prof-erin-wilkerson,40,Erin Wilkerson
+fac-lecturer,prof-li-xu,40,Li Xu
+fac-lecturer,prof-jia-yan,40,Jia Yan
+fac-lecturer,prof-hui-yao,40,Hui Yao
+fac-lecturer,prof-yiren-zheng,80,Yiren Zheng
+fac-lecturer,prof-xiayun-sophia-zhou,40,Xiayun (Sophia) Zhou
+fac-lang,prof-brandon-castrejon,40,Brandon Castrejon
+fac-lang,prof-hwayoung-chun,40,HwaYoung Chun
+fac-lang,prof-joseph-davies,40,Joseph Davies
+fac-lang,prof-laura-davies,60,Laura Davies
+fac-lang,prof-yalin-du,80,Yalin Du
+fac-lang,prof-eric-eberly,40,Eric Eberly
+fac-lang,prof-pablo-encinas-arquero,40,Pablo Encinas Arquero
+fac-lang,prof-liying-feng,40,Liying Feng
+fac-lang,prof-andrew-field,60,Andrew Field
+fac-lang,prof-benjamin-gutscher,20,Benjamin Gutscher
+fac-lang,prof-kristin-hiller,60,Kristin Hiller
+fac-lang,prof-kim-hunter-gordon,20,Kim Hunter-Gordon
+fac-lang,prof-wenting-ji,20,Wenting Ji
+fac-lang,prof-yuechi-kelly,40,Yuechi Kelly
+fac-lang,prof-lauren-knowles,40,Lauren Knowles
+fac-lang,prof-david-krygier,40,David Krygier
+fac-lang,prof-jessica-lee,40,Jessica Lee
+fac-lang,prof-cong-li,20,Cong Li
+fac-lang,prof-jinhua-li,60,Jinhua Li
+fac-lang,prof-junyi-li,60,Junyi Li
+fac-lang,prof-wenjing-wendy-li,20,Wenjing (Wendy) Li
+fac-lang,prof-chang-liu-0,40,Chang Liu
+fac-lang,prof-lu-liu,40,Lu Liu
+fac-lang,prof-yu-miao,40,Yu Miao
+fac-lang,prof-xiaofei-pan,40,Xiaofei Pan
+fac-lang,prof-lianyun-pang,40,Lianyun Pang
+fac-lang,prof-layla-shelmerdine,40,Layla Shelmerdine
+fac-lang,prof-lee-shelmerdine,40,Lee Shelmerdine
+fac-lang,prof-donald-snow,60,Donald Snow
+fac-lang,prof-kevin-sprague,40,Kevin Sprague
+fac-lang,prof-hongyang-tao,80,Hongyang Tao
+fac-lang,prof-christopher-tebbe,40,Christopher Tebbe
+fac-lang,prof-meng-wang,40,Meng Wang
+fac-lang,prof-zhenjie-weng,20,Zhenjie Weng
+fac-lang,prof-peter-john-wergin,40,Peter John Wergin
+fac-lang,prof-li-xu,40,Li Xu
+fac-lang,prof-jia-yan,40,Jia Yan
+fac-lang,prof-hui-yao,40,Hui Yao
+fac-lang,prof-tao-zhang,20,Tao Zhang
+fac-lang,prof-tong-zhang,20,Tong Zhang
+fac-lang,prof-xin-zhang,60,Xin Zhang
+fac-lang,prof-yiren-zheng,80,Yiren Zheng
+fac-lang,prof-xiayun-sophia-zhou,40,Xiayun (Sophia) Zhou
+fac-env,prof-huansheng-cao,40,Huansheng Cao
+fac-env,prof-charles-chang,10,Charles Chang
+fac-env,prof-yajou-chen,40,YaJou Chen
+fac-env,prof-chi-yeung-jimmy-choi,40,Chi-Yeung (Jimmy) Choi
+fac-env,prof-kwang-leong-choy,80,Kwang Leong Choy
+fac-env,prof-jingbo-cui,40,Jingbo Cui
+fac-env,prof-jackson-ewing,60,Jackson Ewing
+fac-env,prof-coraline-goron,40,Coraline Goron
+fac-env,prof-chuanhui-gu,40,Chuanhui Gu
+fac-env,prof-patrick-halpin,60,Patrick Halpin
+fac-env,prof-wumeng-he,40,Wumeng He
+fac-env,prof-ka-leung-lam,10,Ka Leung Lam
+fac-env,prof-binbin-li,80,Binbin Li
+fac-env,prof-puyang-li,60,Puyang Li
+fac-env,prof-zuchuan-li,40,Zuchuan Li
+fac-env,prof-ding-ma,40,Ding Ma
+fac-env,prof-annemieke-van-den-dool,80,Annemieke Van Den Dool
+fac-env,prof-john-vandenberg,100,John Vandenberg
+fac-env,prof-erika-weinthal,60,Erika Weinthal
+fac-env,prof-jonathan-wiener,20,Jonathan Wiener
+fac-env,prof-junjie-zhang,40,Junjie Zhang
+fac-env,prof-yujia-zhang,40,Yujia Zhang
+fac-env,prof-tongshu-zheng,40,Tongshu Zheng
+fac-econ,prof-junius-brown,80,Junius Brown
+fac-econ,prof-jingbo-cui,40,Jingbo Cui
+fac-econ,prof-liuchun-deng,40,Liuchun Deng
+fac-econ,prof-paolo-epifani,80,Paolo Epifani
+fac-econ,prof-paula-ganga,10,Paula Ganga
+fac-econ,prof-ming-gu,40,Ming Gu
+fac-econ,prof-jianzi-he,80,Jianzi He
+fac-econ,prof-wumeng-he,40,Wumeng He
+fac-econ,prof-gergely-horvath,80,Gergely Horvath
+fac-econ,prof-weixi-jiang,80,Weixi Jiang
+fac-econ,prof-xin-jin,80,Xin Jin
+fac-econ,prof-david-landry,60,David Landry
+fac-econ,prof-peiyuan-li,10,Peiyuan Li
+fac-econ,prof-camila-saez-muller,40,Camila Saez Muller
+fac-econ,prof-peter-sattler,60,Peter Sattler
+fac-econ,prof-xiao-wang,40,Xiao Wang
+fac-econ,prof-qian-wu,40,Qian Wu
+fac-econ,prof-feifan-zhang,40,Feifan Zhang
+fac-econ,prof-luyao-zhang,10,Luyao Zhang
+fac-econ,prof-xiaochen-zhang,40,Xiaochen Zhang
+fac-gh,prof-isaac-amoah,20,Isaac Amoah
+fac-gh,prof-rebecca-hock,20,Rebecca Hock
+fac-gh,prof-weixi-jiang,60,Weixi Jiang
+fac-gh,prof-yunguo-liu,80,Yunguo Liu
+fac-gh,prof-qian-long,60,Qian Long
+fac-gh,prof-truls-ostbye,20,Truls Ostbye
+fac-gh,prof-shenglan-tang,20,Shenglan Tang
+fac-gh,prof-jason-walsman,20,Jason Walsman
+fac-gh,prof-chenkai-wu,60,Chenkai Wu
+fac-gh,prof-fujie-xu,60,Fujie Xu
+fac-gh,prof-hanzhang-xu,80,Hanzhang Xu
+fac-gh,prof-lijing-yan,60,Lijing Yan
+fac-gh,prof-xinyu-zhang,60,Xinyu Zhang
+fac-gh,prof-jinkou-zhao,100,Jinkou Zhao
+fac-gh,prof-zhibin-zhao,80,Zhibin Zhao
+fac-math,prof-xingshi-cai,20,Xingshi Cai
+fac-math,prof-konstantinos-efstathiou,60,Konstantinos Efstathiou
+fac-math,prof-pascal-grange,60,Pascal Grange
+fac-math,prof-huaxiong-huanghuanghuaxiong,60,Huaxiong Huang（黄华雄）
+fac-math,prof-zhenghui-huo,20,Zhenghui Huo
+fac-math,prof-lin-jiu,20,Lin Jiu
+fac-math,prof-heejin-lee,20,Heejin Lee
+fac-math,prof-georg-may,60,Georg May
+fac-math,prof-pietro-sgobba,80,Pietro Sgobba
+fac-math,prof-marcus-werner,60,Marcus Werner
+fac-math,prof-shixin-xu,60,Shixin Xu
+fac-math,prof-xiaoqian-xu,60,Xiaoqian Xu
+fac-hist,prof-bryce-beemer,20,Bryce Beemer
+fac-hist,prof-titas-chakraborty,60,Titas Chakraborty
+fac-hist,prof-ruochen-chen,100,Ruochen Chen
+fac-hist,prof-andrew-field,60,Andrew Field
+fac-hist,prof-zach-fredman,60,Zach Fredman
+fac-hist,prof-joseph-giacomelli,20,Joseph Giacomelli
+fac-hist,prof-kolleen-guy,60,Kolleen Guy
+fac-hist,prof-jan-hua-henning,20,Jan Hua-Henning
+fac-hist,prof-selina-lai-henderson,60,Selina Lai-Henderson
+fac-hist,prof-lei-lin,20,Lei Lin
+fac-hist,prof-jesse-olsavsky,20,Jesse Olsavsky
+fac-hist,prof-qian-zhu,60,Qian Zhu
+fac-data,prof-pengzhan-guo,20,Pengzhan Guo
+fac-data,prof-rui-hu,60,Rui Hu
+fac-data,prof-kaizhu-huang,80,Kaizhu Huang
+fac-data,prof-ming-chun-huang,40,Ming-Chun Huang
+fac-data,prof-yucheng-jin,60,Yucheng Jin
+fac-data,prof-xin-li,20,Xin Li
+fac-data,prof-yanran-li,60,Yanran Li
+fac-data,prof-zuchuan-li,60,Zuchuan Li
+fac-data,prof-jiang-long,80,Jiang Long
+fac-data,prof-bing-luo,20,Bing Luo
+fac-data,prof-xiaoxiao-miao,60,Xiaoxiao Miao
+fac-data,prof-mustafa-misir,80,Mustafa Misir
+fac-data,prof-markus-neumann,60,Markus Neumann
+fac-data,prof-giovanni-santini,60,Giovanni Santini
+fac-data,prof-jiacheng-shen,60,Jiacheng Shen
+fac-data,prof-peng-sun,60,Peng Sun
+fac-data,prof-feng-tian,80,Feng Tian
+fac-data,prof-juan-carlos-vasquez,60,Juan Carlos Vasquez
+fac-data,prof-paul-weng,80,Paul Weng
+fac-data,prof-dongmian-zou,60,Dongmian Zou
+fac-arts,prof-maximiliano-amici,40,Maximiliano Amici
+fac-arts,prof-benjamin-bacon,60,Benjamin Bacon
+fac-arts,prof-yecheng-kent-cao,40,Yecheng (Kent) Cao
+fac-arts,prof-jung-choi,60,Jung Choi
+fac-arts,prof-kaley-clements,40,Kaley Clements
+fac-arts,prof-ziv-zeev-cohen,40,Ziv Ze’ev Cohen
+fac-arts,prof-giada-ferrucci,100,Giada Ferrucci
+fac-arts,prof-seth-henderson,40,Seth Henderson
+fac-arts,prof-fan-liang,10,Fan Liang
+fac-arts,prof-jiran-niu,60,Jiran Niu
+fac-arts,prof-erin-wilkerson,60,Erin Wilkerson
+fac-arts,prof-zairong-xiang,60,Zairong Xiang
+fac-arts,prof-vivian-xu,40,Vivian Xu
+fac-arts,prof-qian-zhu,60,Qian Zhu
+fac-hum,prof-stephanie-anderson,40,Stephanie Anderson
+fac-hum,prof-emerson-bodde,40,Emerson Bodde
+fac-hum,prof-kyle-fruh,60,Kyle Fruh
+fac-hum,prof-oren-hanner,80,Oren Hanner
+fac-hum,prof-nathan-hauthaler,40,Nathan Hauthaler
+fac-hum,prof-kristin-hiller,60,Kristin Hiller
+fac-hum,prof-jan-hua-henning,40,Jan Hua-Henning
+fac-hum,prof-sungjin-im,100,Sungjin Im
+fac-hum,prof-selina-lai-henderson,60,Selina Lai-Henderson
+fac-hum,prof-ye-lu,60,Ye Lu
+fac-hum,prof-adrien-mbar-pouille,40,Adrien Mbar Pouille
+fac-hum,prof-donald-snow,60,Donald Snow
+fac-hum,prof-yachao-sun,40,Yachao Sun
+fac-hum,prof-ben-van-overmeire,60,Ben Van Overmeire
+fac-hum,prof-hwa-yeong-wang,40,Hwa Yeong Wang
+fac-hum,prof-daniel-weissglass,40,Daniel Weissglass
+fac-hum,prof-zairong-xiang,60,Zairong Xiang
+fac-hum,prof-yili-zhou,80,Yili Zhou
+fac-sci,prof-floyd-beckford,80,Floyd Beckford
+fac-sci,prof-chia-chien-eric-chen,60,Chia-Chien (Eric) Chen
+fac-sci,prof-linfeng-huang,80,Linfeng Huang
+fac-sci,prof-ferdinand-kappes,40,Ferdinand Kappes
+fac-sci,prof-eunyu-kim,20,Eunyu Kim
+fac-sci,prof-sze-chai-kwok,40,Sze Chai Kwok
+fac-sci,prof-joohyun-lee,20,Joohyun Lee
+fac-sci,prof-xianzhi-lin,20,Xianzhi Lin
+fac-sci,prof-rui-liu,60,Rui Liu
+fac-sci,prof-pedro-rada,40,Pedro Rada
+fac-sci,prof-renee-richer,80,Renee Richer
+fac-sci,prof-shu-kit-eric-tam,60,Shu Kit Eric Tam
+fac-sci,prof-anastasia-tsigkou,80,Anastasia Tsigkou
+fac-sci,prof-avner-vengosh,80,Avner Vengosh
+fac-sci,prof-jianbo-yue,80,Jianbo Yue
+sport-club,sport-badminton,40,DKU Badminton
+sport-club,sport-basketball-m,10,DKU Basketball (M)
+sport-club,sport-basketball-w,10,DKU Basketball (W)
+sport-club,sport-chinese-dance-dkcd,100,DKU Chinese Dance (DKCD)
+sport-club,sport-climbing-club,100,DKU Climbing Club
+sport-club,sport-equestrian,100,DKU Equestrian
+sport-club,sport-fencing,100,DKU Fencing
+sport-club,sport-football-m,10,DKU Football (M)
+sport-club,sport-football-w,10,DKU Football (W)
+sport-club,sport-go-kart-club,100,DKU Go-Kart Club
+sport-club,sport-golf,100,DKU Golf
+sport-club,sport-historical-european-martial-arts-hema,100,DKU Historical European Martial Arts (HEMA)
+sport-club,sport-judo,80,DKU Judo
+sport-club,sport-kendo,100,DKU Kendo
+sport-club,sport-running,80,DKU Running
+sport-club,sport-sailing,100,DKU Sailing
+sport-club,sport-street-dance,100,DKU Street Dance
+sport-club,sport-table-tennis,80,DKU Table Tennis
+sport-club,sport-tai-chi,100,DKU Tai Chi
+sport-club,sport-tennis,10,DKU Tennis
+sport-club,sport-ultimate-frisbee,80,DKU Ultimate Frisbee
+sport-club,sport-volleyball-m,40,DKU Volleyball (M)
+sport-club,sport-volleyball-w,40,DKU Volleyball (W)
+sport-club,sport-wushu-bingdao,100,DKU Wushu Bingdao
+sport-club,sport-yoga,80,DKU Yoga
+facility,fac-swimming-pool,80,Swimming Pool
+facility,fac-indoor-climbing-wall,40,Indoor Climbing Wall
+facility,fac-indoor-running-track,40,Indoor Running Track
+facility,fac-multipurpose-gymnasium,40,Multipurpose Gymnasium
+facility,fac-primary-basketball-court,40,Primary Basketball Court
+facility,fac-badminton-courts,40,Badminton Courts
+facility,fac-table-tennis-tables,40,Table Tennis Tables
+facility,fac-squash-racquetball-courts,40,Squash/Racquetball Courts
+facility,fac-martial-arts-dojo,40,Martial Arts Dojo
+facility,fac-yoga-and-dance-studios,10,Yoga and Dance Studios
+facility,fac-spinning-and-rowing-studios,40,Spinning and Rowing Studios
+facility,fac-functional-and-trx-area,40,Functional and TRX Area
+facility,fac-football-field,100,Football Field
+facility,fac-outdoor-athletics-track,80,Outdoor Athletics Track
+facility,fac-outdoor-tennis-courts,80,Outdoor Tennis Courts
+facility,fac-outdoor-pickleball-courts,80,Outdoor Pickleball Courts
+campus,loc-academic-building,10,Academic Building
+campus,loc-administration-building,80,Administration Building
+campus,loc-community-center,60,Community Center
+campus,loc-conference-center,10,Conference Center
+campus,loc-duke-kunshan-observatory,100,Duke Kunshan Observatory
+campus,loc-graduate-student-center,60,Graduate Student Center
+campus,loc-innovation-building,100,Innovation Building
+campus,loc-phase-1-residence-halls,60,Phase 1 Residence Halls
+campus,loc-residential-buildings-a-h,60,Residential Buildings A-H
+campus,loc-employee-center-a-f,60,Employee Center A-F
+campus,loc-faculty-residence,60,Faculty Residence
+campus,loc-sports-complex,10,Sports Complex
+campus,loc-visitor-center,80,Visitor Center
+campus,loc-whu-duke-research-institute,80,WHU-Duke Research Institute
+campus,loc-water-pavilion,100,Water Pavilion
+campus,loc-campus-familymart,80,Campus FamilyMart
+campus,loc-library,40,DKU Library
+kunshan,ks-dayu-bay,10,Dayu Bay
+kunshan,ks-kunshan-forest-park,60,Kunshan Forest Park
+kunshan,ks-tinglin-park,20,Tinglin Park
+kunshan,ks-chongyuan-temple,80,Chongyuan Temple
+kunshan,ks-yangcheng-lake,60,Yangcheng Lake
+kunshan,ks-kunshan-culture-and-art-center,20,Kunshan Culture and Art Center
+kunshan,ks-kunshan-sports-center,60,Kunshan Sports Center
+kunshan,ks-kunshan-bird-and-flower-market,80,Kunshan Bird and Flower Market
+kunshan,ks-zhengyi-old-street,20,Zhengyi Old Street
+kunshan,ks-mixc-kunshan,20,MixC Kunshan
+kunshan,ks-golden-eagle-kunshan,40,Golden Eagle Kunshan
+kunshan,ks-kunshan-wanda-plaza,40,Kunshan Wanda Plaza
+kunshan,ks-nine-square,10,Nine Square
+kunshan,ks-bacheng-water-town,20,Bacheng Water Town
+kunshan,ks-qiandeng-ancient-town,40,Qiandeng Ancient Town
+kunshan,ks-jinxi-water-town,60,Jinxi Water Town
+kunshan,ks-zhouzhuang-ancient-town,100,Zhouzhuang Ancient Town
+kunshan,ks-kunshan-south-railway-station,80,Kunshan South Railway Station
+kunshan,ks-kunshan-24-hour-self-service-library,40,Kunshan 24-Hour Self-Service Library
+kunshan,ks-central-lake-park,10,Central Lake Park (中心湖公园)
+kunshan,ks-suzhou-museum,80,Suzhou Museum
+kunshan,ks-pingjiang-road,60,Pingjiang Road
+kunshan,ks-shantang-street,60,Shantang Street
+kunshan,ks-master-of-the-nets-garden,100,Master of the Nets Garden
+kunshan,ks-the-bund,100,The Bund
+kunshan,ks-shanghai-museum,100,Shanghai Museum
+kunshan,ks-people-s-square,80,People's Square
+kunshan,ks-nanjing-road,80,Nanjing Road
+kunshan,ks-shanghai-disneyland-park,100,Shanghai Disneyland Park
+kunshan,ks-chenghuang-temple-shanghai,60,Chenghuang Temple (Shanghai)
+heritage,ks-chongyuan-temple,60,Chongyuan Temple
+heritage,ks-bacheng-water-town,10,Bacheng Water Town
+heritage,ks-qiandeng-ancient-town,20,Qiandeng Ancient Town
+heritage,ks-jinxi-water-town,60,Jinxi Water Town
+heritage,ks-zhouzhuang-ancient-town,80,Zhouzhuang Ancient Town
+heritage,ks-pingjiang-road,40,Pingjiang Road
+heritage,ks-shantang-street,40,Shantang Street
+heritage,ks-master-of-the-nets-garden,80,Master of the Nets Garden
+heritage,ks-the-bund,80,The Bund
+heritage,ks-chenghuang-temple-shanghai,40,Chenghuang Temple (Shanghai)
+club,sport-badminton,20,DKU Badminton
+club,sport-basketball-m,10,DKU Basketball (M)
+club,sport-basketball-w,10,DKU Basketball (W)
+club,sport-chinese-dance-dkcd,100,DKU Chinese Dance (DKCD)
+club,sport-climbing-club,100,DKU Climbing Club
+club,sport-equestrian,100,DKU Equestrian
+club,sport-fencing,100,DKU Fencing
+club,sport-football-m,10,DKU Football (M)
+club,sport-football-w,10,DKU Football (W)
+club,sport-go-kart-club,100,DKU Go-Kart Club
+club,sport-golf,100,DKU Golf
+club,sport-historical-european-martial-arts-hema,100,DKU Historical European Martial Arts (HEMA)
+club,sport-judo,60,DKU Judo
+club,sport-kendo,100,DKU Kendo
+club,sport-running,60,DKU Running
+club,sport-sailing,100,DKU Sailing
+club,sport-street-dance,100,DKU Street Dance
+club,sport-table-tennis,60,DKU Table Tennis
+club,sport-tai-chi,100,DKU Tai Chi
+club,sport-tennis,10,DKU Tennis
+club,sport-ultimate-frisbee,60,DKU Ultimate Frisbee
+club,sport-volleyball-m,20,DKU Volleyball (M)
+club,sport-volleyball-w,20,DKU Volleyball (W)
+club,sport-wushu-bingdao,100,DKU Wushu Bingdao
+club,sport-yoga,60,DKU Yoga
+club,club-dku-model-united-nations,100,DKU Model United Nations
+club,club-mathematical-modeling-club,100,Mathematical Modeling Club
+club,club-student-research-club,100,Student Research Club
+club,club-dku-philosophy-organization,100,DKU Philosophy Organization
+club,club-key-club,100,Key Club
+club,club-drama-queens,100,Drama Queens
+club,club-chinese-calligraphy-painting-club,100,Chinese Calligraphy & Painting Club
+club,club-duke-kunshan-music,100,Duke Kunshan Music
+club,club-glee-choir-club,100,Glee Choir Club
+club,club-campus-activities-board,100,Campus Activities Board
+tradition,event-mid-autumn-festival-celebration,40,Mid-Autumn Festival Celebration
+tradition,event-halloween-party-and-haunted-house,80,Halloween Party and Haunted House
+tradition,event-thanksgiving-dinner,40,Thanksgiving Dinner
+tradition,event-culture-carnival,40,Culture Carnival
+tradition,event-senior-banquet,40,Senior Banquet
+tradition,event-dku-arts-music-festival,40,DKU Arts & Music Festival
+holiday,event-mid-autumn-festival-break-2026,40,Mid-Autumn Festival Break 2026
+holiday,event-national-day-holiday-2026,40,National Day Holiday 2026
+holiday,event-spring-festival-holiday-2027,60,Spring Festival Holiday 2027
+holiday,event-qing-ming-2027,60,Qing Ming 2027
+holiday,event-international-labor-day-holiday-2027,60,International Labor Day Holiday 2027
+program,prog-master-of-engineering-in-electrical-and-computer,20,Master of Engineering in Electrical and Computer Engineering
+program,prog-master-of-environmental-policy,20,Master of Environmental Policy
+program,prog-master-of-science-in-medical-physics,60,Master of Science in Medical Physics
+program,prog-master-of-science-in-global-health,60,Master of Science in Global Health
+program,prog-master-of-management-studies,60,Master of Management Studies

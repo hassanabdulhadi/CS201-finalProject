@@ -7,7 +7,7 @@ import com.longshot.game.DiveService.GuessResult;
 import com.longshot.game.DiveService.PromptState;
 import com.longshot.game.DiveService.Status;
 import com.longshot.game.GameException;
-import com.longshot.game.RarityScorer;
+import com.longshot.game.RatedAnswer;
 import com.longshot.game.RunKey;
 import com.longshot.game.Tier;
 import com.longshot.model.DiveEntry;
@@ -313,7 +313,7 @@ public class DivePlayer extends Div {
         switch (r.outcome()) {
             case ACCEPTED -> {
                 stopPolling();
-                showReveal(r.state(), r.scored(), r.fuzzy());
+                showReveal(r.state(), r.rated(), r.fuzzy());
             }
             case TIME_UP -> {
                 stopPolling();
@@ -363,7 +363,7 @@ public class DivePlayer extends Div {
         }
     }
 
-    private void showReveal(PromptState ps, RarityScorer.Scored scored, boolean fuzzy) {
+    private void showReveal(PromptState ps, RatedAnswer rated, boolean fuzzy) {
         activeIndex = -1;
         timerBar = null;
         DiveState s = dive.state(playerId, run);
@@ -420,33 +420,32 @@ public class DivePlayer extends Div {
 
     /** A taste of the answer list: the most obvious answers and some Long Shots. */
     private Div examples(Prompt prompt, String chosenId) {
-        LinkedHashMap<String, RarityScorer.Scored> all = dive.reveal(prompt, day);
-        List<RarityScorer.Scored> sorted = new ArrayList<>(all.values());
-        sorted.sort(Comparator.comparingDouble(RarityScorer.Scored::ratio).reversed());
+        List<RatedAnswer> sorted = new ArrayList<>(dive.reveal(prompt));
+        sorted.sort(Comparator.comparingInt(RatedAnswer::points)); // most obvious (fewest points) first, stable
         Div d = new Div();
         d.addClassName("examples");
         if (sorted.get(0).tier() == sorted.get(sorted.size() - 1).tier()) {
-            Paragraph same = new Paragraph("Every answer to this prompt is worth the same so far (" + sorted.get(0).tier().label()
-                    + "). Scores spread out as more players answer.");
+            Paragraph same = new Paragraph("Every answer to this prompt is worth the same: " + sorted.get(0).tier().label()
+                    + ", " + sorted.get(0).points() + " points.");
             same.addClassName("muted");
             d.add(same);
             return d;
         }
         d.add(exampleLine("Most obvious", sorted.subList(0, Math.min(3, sorted.size())), chosenId));
-        List<RarityScorer.Scored> rare = new ArrayList<>(sorted.subList(Math.max(0, sorted.size() - 3), sorted.size()));
+        List<RatedAnswer> rare = new ArrayList<>(sorted.subList(Math.max(0, sorted.size() - 3), sorted.size()));
         Collections.reverse(rare);
         d.add(exampleLine("Rarest", rare, chosenId));
         return d;
     }
 
-    private Div exampleLine(String label, List<RarityScorer.Scored> items, String chosenId) {
+    private Div exampleLine(String label, List<RatedAnswer> items, String chosenId) {
         Div p = new Div();
         p.addClassName("example-line");
         Span l = new Span(label);
         l.addClassName("example-label");
         Div names = new Div();
         names.addClassName("example-names");
-        for (RarityScorer.Scored s : items) {
+        for (RatedAnswer s : items) {
             Span n = new Span(s.entry().name());
             n.addClassName("tier-text-" + s.tier().css());
             if (s.entry().id().equals(chosenId)) n.addClassName("chosen");
@@ -600,7 +599,7 @@ public class DivePlayer extends Div {
     private Div answerList(Prompt prompt, String chosenId) {
         Div inner = new Div();
         inner.addClassName("acc-inner");
-        EnumMap<Tier, List<RarityScorer.Scored>> byTier = new RarityScorer().byTier(dive.reveal(prompt, day).values());
+        EnumMap<Tier, List<RatedAnswer>> byTier = RatedAnswer.byTier(dive.reveal(prompt));
         List<Tier> order = new ArrayList<>(byTier.keySet());
         Collections.reverse(order); // Long Shots first
         for (Tier t : order) {
@@ -613,7 +612,7 @@ public class DivePlayer extends Div {
             gh.addClassName("answer-group-head");
             Div names = new Div();
             names.addClassName("answer-names");
-            for (RarityScorer.Scored s : byTier.get(t)) {
+            for (RatedAnswer s : byTier.get(t)) {
                 Anchor a = new Anchor(s.entry().sourceUrl() == null ? "#" : s.entry().sourceUrl(), s.entry().name());
                 a.setTarget("_blank");
                 a.getElement().setAttribute("rel", "noopener noreferrer");

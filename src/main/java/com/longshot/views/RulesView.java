@@ -34,9 +34,8 @@ public class RulesView extends Div {
         scoring.addClassName("section-title");
         add(scoring, tiers);
         add(section(null,
-                "Rarer valid answers score more. An answer's rarity is its estimated share of all answers to that prompt, compared with an even split.",
-                "Before anyone has played, the estimate comes from a deterministic catalog rarity score: small groups, far-away places, event-only items, recent verified dates and documented one-of-a-kind features count as rarer.",
-                "As players answer, real popularity takes over (with smoothing, so a few players can't flip a tier at once). Your points are fixed at the moment you answer.",
+                "Rarer valid answers score more. Every accepted answer to every prompt has a fixed number of points, from 10 for the most obvious to 100 for a true long shot.",
+                "The points never change: the same answer to the same prompt always scores the same, for every player, on every day.",
                 "After each prompt you see why your answer scored what it did. After the run you can open every accepted answer, grouped by tier."));
 
         add(section("Where the answers come from",

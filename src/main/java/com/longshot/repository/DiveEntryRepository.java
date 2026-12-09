@@ -28,11 +28,6 @@ public interface DiveEntryRepository extends JpaRepository<DiveEntry, Long> {
     /** Most recent free-play run of a player, or none. */
     Optional<DiveEntry> findFirstByPlayerIdAndModeOrderByRunNoDescPromptIndexAsc(Long playerId, RunKey.Mode mode);
 
-    /** How often each answer was given to a prompt by other players in real (non-practice) runs: rows of (answerId, count). */
-    @Query("select d.answerId, count(d) from DiveEntry d where d.promptId = :promptId and d.answerId is not null "
-            + "and d.mode <> com.longshot.game.RunKey.Mode.PRACTICE and d.player.id <> :excludePlayer group by d.answerId")
-    List<Object[]> answerCounts(@Param("promptId") String promptId, @Param("excludePlayer") Long excludePlayer);
-
     /** Rows of (playerId, displayName, gameDay, runNo, points) for finished prompts of one mode. */
     @Query("select d.player.id, d.player.displayName, d.gameDay, d.runNo, d.points from DiveEntry d "
             + "where d.mode = :mode and d.finishedAt is not null")

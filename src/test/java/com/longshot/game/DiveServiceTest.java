@@ -33,7 +33,6 @@ class DiveServiceTest {
     @Autowired GameClock clock;
     @Autowired LeaderboardService leaderboard;
     @Autowired CollectionService collection;
-    @Autowired RarityScorer scorer;
     @Autowired com.longshot.catalog.Catalog catalog;
 
     LocalDate today;
@@ -53,15 +52,15 @@ class DiveServiceTest {
 
     Player newPlayer(String name) { return players.register(name, name, "password123"); }
 
-    /** The answers of a prompt ordered from most obvious to rarest under the current scoring. */
+    /** The answers of a prompt ordered from most obvious (fewest points) to rarest. */
     List<Entry> obviousToRare(Prompt p) {
-        List<RarityScorer.Scored> s = new ArrayList<>(dive.reveal(p, today).values());
-        s.sort(Comparator.comparingDouble(RarityScorer.Scored::ratio).reversed());
-        return s.stream().map(RarityScorer.Scored::entry).toList();
+        List<RatedAnswer> s = new ArrayList<>(dive.reveal(p));
+        s.sort(Comparator.comparingInt(RatedAnswer::points));
+        return s.stream().map(RatedAnswer::entry).toList();
     }
 
     int spread(Prompt p) {
-        IntSummaryStatistics st = dive.reveal(p, today).values().stream().mapToInt(RarityScorer.Scored::points).summaryStatistics();
+        IntSummaryStatistics st = dive.reveal(p).stream().mapToInt(RatedAnswer::points).summaryStatistics();
         return st.getMax() - st.getMin();
     }
 
@@ -93,7 +92,8 @@ class DiveServiceTest {
         assertThat(ra.outcome()).isEqualTo(DiveService.Outcome.ACCEPTED);
         assertThat(rb.outcome()).isEqualTo(DiveService.Outcome.ACCEPTED);
         assertThat(rb.state().entry().getPoints()).isGreaterThan(ra.state().entry().getPoints());
-        assertThat(rb.state().entry().getExplanation()).contains("Ratio");
+        assertThat(rb.state().entry().getPoints()).isEqualTo(p.points(rare.id()));       // straight from answer_points.csv
+        assertThat(rb.state().entry().getExplanation()).contains(rare.name()).contains("points");
     }
 
     @Test

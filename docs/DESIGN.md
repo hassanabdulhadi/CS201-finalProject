@@ -10,7 +10,7 @@
 | First valid answer locks the prompt | `finishedAt` is set, and later guesses are refused. `@Version` optimistic locking blocks double submits. |
 | No answer twice in one run | A `HashSet` of answer ids already used in other prompts that day. |
 | Prompts in order | Prompt *n* can only start when 1…n-1 are finished. |
-| Only today counts | Past days are playable as **practice** (`practice = true`): never on the leaderboard and not used for crowd statistics. They can be reset. |
+| Only today counts | Past days are playable as **practice** (`practice = true`): never on the leaderboard. They can be reset. |
 | One daily run per day | Unique constraint `(player, game_day, mode, run_no, prompt_index)`; a run is a `RunKey` (DAILY / PRACTICE / FREE + run number). |
 | Free play: unlimited runs | Each FREE run picks 7 random prompts (seeded by player + run number, so a reload shows the same set, avoiding the previous run's prompts). "New run" starts the next number immediately. Best run goes on its own board; daily boards are unaffected. |
 
@@ -19,7 +19,7 @@
 * A key is the text decomposed (Unicode), with accents dropped, lower-cased, "&" turned into "and", and only letters and digits kept. "Mid-Autumn" = "mid autumn" = "midautumn". Chinese characters are kept.
 * Generated spellings: no "DKU"/"The" prefix; no "Lab"/"Group"/"Club"/"Water Town"/"Ancient Town"/"Holiday"/"Break" suffix; no trailing year; the part before a colon; an acronym in brackets (HEMA, SMIIP); Men's/Women's for (M)/(W); people's names in either order. `aliases.csv` adds common names (e.g. 周庄, MixC, Chinese New Year).
 * Filler around a typed answer is ignored: leading "DKU"/"Duke Kunshan"/"The", trailing "club"/"team"/"lab"/"society"... ("DKU volleyball club" works).
-* An answer that fits several entries (e.g. "Volleyball" = men's or women's club) is accepted. It counts as the most common candidate not already used in the run, so a vague answer never out-scores a precise one.
+* An answer that fits several entries (e.g. "Volleyball" = men's or women's club) is accepted. It counts as the candidate with the fewest points that is not already used in the run, so a vague answer never out-scores a precise one.
 * Lookup: `Collections.binarySearch` on a sorted `ArrayList` of keys (O(log n)), then a `HashMap` key → id.
 * Typos: if nothing matches exactly, one unambiguous key within edit distance 1 (5+ characters) or 2 (12+ characters) is accepted and marked "typo forgiven".
 * **Word-level fallback** (`WordIndex`): when the whole text is not a known spelling, it is compared word by word.
@@ -32,38 +32,24 @@
   * If several answers fit, the one whose remaining words are all omittable wins ("Zu Chongzhi" means Zu Chongzhi Center, not one of its labs).
   * Faculty: the typed words must include part of the family name. "Bacon" or "Prof. Bacon" is accepted; "Benjamin" or "Chen" alone is not.
 
-## Scoring (`RarityScorer`, `FamiliarityPrior`)
+## Scoring (`answer_points.csv`, `RatedAnswer`)
 
-An answer is rare when few people would give it. For each answer *a* in a prompt with *n* answers:
+Every (prompt, answer) pair has a fixed number of points, stored in `src/main/resources/seed/answer_points.csv` (`prompt_id,answer_id,points,answer`, 778 rows). The tier follows from the points:
 
-```
-share(a) = (crowd(a) + K · prior(a)) / (crowdTotal + K)      K = max(20, 2n) pseudo-answers
-ratio(a) = share(a) · n                                       1.0 = an even split
-tier     = TreeMap.floorEntry(ratio)
-```
+| points | tier |
+|---:|---|
+| 10 | Obvious |
+| 20 | Common |
+| 40 | Solid |
+| 60 | Sharp |
+| 80 | Obscure |
+| 100 | Long Shot |
 
-| ratio | tier | points |
-|---|---|---:|
-| ≥ 2.5 | Obvious | 10 |
-| 1.5 – 2.5 | Common | 20 |
-| 0.9 – 1.5 | Solid | 40 |
-| 0.5 – 0.9 | Sharp | 60 |
-| 0.25 – 0.5 | Obscure | 80 |
-| < 0.25 | Long Shot | 100 |
-
-* **crowd(a)** is how many earlier players gave *a* to this prompt in daily runs, on any day. The player's own answers don't count.
-* **prior(a)** ∝ e^((50 − s)/10), where *s* is a deterministic 0–100 rarity score built from catalog data:
-  * the DKU COLLECT formula 0.40·Scarcity + 0.30·Difficulty + 0.20·Newness + 0.10·Distinctiveness, where:
-    * Scarcity is small categories and groups;
-    * Difficulty is Haversine distance from campus, and event-only items;
-    * Newness counts verified dates only;
-    * Distinctiveness is a documented unique feature;
-  * −10 for each other entry that names this one (at most −30). This is a small corpus-frequency signal, e.g. a lab page naming its PI;
-  * faculty titles: −8 for each extra role (at most −24); +12 Visiting, +15 Adjunct, +10 research-only titles.
-* With no players, the prior decides. As answers accumulate, real popularity takes over. K stops one or two players from flipping a tier.
-* Points are stored when you answer, so your score never changes afterwards.
-* After each prompt the player sees the counts, the smoothed share, the prior and the ratio that produced their points.
-* The prior is a proxy, not a survey of what students know. Prompts with no distinguishing data, such as the 10 Social Sciences labs, give every answer the same value until people play. The game says so in that case.
+* The values were generated once, on 2026-12-09, from the earlier rarity formula with no player data. Then the formula was removed. To change an answer's value, edit the CSV.
+* `Catalog` loads the table into a `HashMap` prompt id → (answer id → points). At startup it checks three things: every answer of every prompt has a row, every value is one of the six above, and no row names an unknown prompt or answer. A bad table stops the app instead of scoring 0.
+* `Prompt.points(id)` is an O(1) lookup, and `Tier.fromPoints` turns the value into its tier.
+* The same answer always scores the same, for every player, on every day. Points are also stored with each answer in `DiveEntry`.
+* After each prompt the player sees the answer, its tier and its points. When every answer of a prompt has the same value, the game says so.
 
 ## Data structures
 
@@ -72,15 +58,14 @@ tier     = TreeMap.floorEntry(ratio)
 | `ArrayList` | prompt answer pools, catalog entries, sorted alias keys, schedule shuffle | ordered, O(1) index access; sorted copy for binary search |
 | `Collections.binarySearch` | `AnswerIndex.lookup`; `WordIndex` prefix search | O(log n) exact answer lookup; O(log V + k) for words starting with "climb" |
 | `HashMap` **inverted index** | `WordIndex.postings`: word → ids of the answers containing it | O(1) per typed word; candidates by intersecting `LinkedHashSet`s |
-| `HashMap` | id → entry, key → id, crowd counts, leaderboard aggregation, topic caps, mention counts | O(1) lookups |
+| `HashMap` | id → entry, key → id, prompt → answer → points, leaderboard aggregation, topic caps | O(1) lookups |
 | `HashSet` | answers used in today's run, collection ownership, unique ids at load, yesterday's prompts | O(1) membership, no duplicates |
-| `LinkedHashMap` / `LinkedHashSet` | prompts in CSV order, scored pool in pool order, alias spellings in insertion order | predictable iteration |
+| `LinkedHashMap` / `LinkedHashSet` | prompts in CSV order, alias spellings in insertion order | predictable iteration |
 | `ArrayDeque` as **queue** | `DivePlayer.queue`: prompts still to play | FIFO, O(1) offer/poll/peek |
 | `ArrayDeque` as **stack** | `GuessHistory`: this prompt's wrong guesses, newest first | LIFO, O(1) push/pop |
 | `LinkedList` | `RecentFeed`: last 8 finds in the collection | O(1) addFirst/removeLast |
 | `PriorityQueue` | `TopK`: top 10 on each leaderboard | min-heap, O(n log k) |
 | `TreeSet` | leaderboard ranking (score desc, name, id); `headSet(me).size()` gives your rank | O(log n) insert, sorted order |
-| `TreeMap` | ratio → tier (`floorEntry`) | O(log n) band lookup |
 | `EnumMap` | answers grouped by tier, collection progress by category | compact, ordered by enum |
 
 ## Interface and motion
@@ -101,16 +86,18 @@ All motion is plain CSS in `src/main/frontend/themes/long-shot/styles.css`, with
   * data loads; case, punctuation and spacing; generated aliases; Chinese alias; name order;
   * natural club phrasings; ambiguous answers list every candidate; typo tolerance; sorted keys for binary search;
   * words in any order with unimportant words left out; vague answers still refused; faculty need the family name.
-* **RarityScorerTest (5):** tier bands; rarer prior never scores fewer points; crowd popularity makes an answer Obvious; one answer can't swing a large pool; tier distribution printed for every prompt.
-* **DiveServiceTest (9):**
+* **AnswerPointsTest (5):** every answer of every prompt has valid points (778 pairs); known values (Indoor Climbing Wall 40, Benjamin Bacon 60); points → tier; answers grouped by tier in tier order; tier distribution printed for every prompt.
+* **DiveServiceTest (12):**
   * two players, same prompt, different answers → different scores;
   * wrong guesses keep the prompt open;
   * timeout after 25 s → 0;
   * reloading keeps the timer;
   * prompts must be played in order;
   * no answer reuse;
+  * a vague answer counts as an unused candidate;
   * daily vs practice rules;
   * a full run feeds the leaderboard and the collection;
+  * free play: unlimited runs with new prompts, stable across reloads;
   * registration validation and BCrypt.
 * **DailyScheduleTest (3):** deterministic; 7 distinct prompts within topic caps over 60 days; days differ.
 * **StructuresTest (3)** and **LeaderboardRankingTest (1):** `TopK`, `GuessHistory`, `RecentFeed`, `TreeSet` rank.
